@@ -1,72 +1,44 @@
 import { motion } from "framer-motion";
-import {
-  BarChart3,
-  Zap,
-  Shield,
-  Settings,
-  Users,
-  Globe,
-} from "lucide-react";
-import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
+import { CheckCircle2 } from "lucide-react";
 
 const features = [
   {
-    title: "Real-time Analytics",
-    description: "Get instant insights with our powerful analytics dashboard",
-    icon: BarChart3,
-    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+    title: "Sustainability analysis",
+    description: "Get a deep understanding of sustainability from your documents",
   },
   {
-    title: "Lightning Fast",
-    description: "Optimized performance for the smoothest experience",
-    icon: Zap,
-    image: "https://images.unsplash.com/photo-1556228578-567ba127e37f",
+    title: "ESG benchmarking",
+    description: "Compare your portfolio with industry standards",
   },
   {
-    title: "Enterprise Security",
-    description: "Bank-grade security to protect your valuable data",
-    icon: Shield,
-    image: "https://images.unsplash.com/photo-1524678606370-a47ad25cb82a",
+    title: "Automated reporting",
+    description: "Save time with AI-powered report generation",
   },
   {
-    title: "Easy Integration",
-    description: "Simple setup process with your existing tools",
-    icon: Settings,
-    image: "https://images.unsplash.com/photo-1525904097878-94fb15835963",
-  },
-  {
-    title: "Team Collaboration",
-    description: "Work together seamlessly with your team",
-    icon: Users,
-    image: "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f",
-  },
-  {
-    title: "Global Access",
-    description: "Access your data from anywhere in the world",
-    icon: Globe,
-    image: "https://images.unsplash.com/photo-1642942552831-f4cb4ec9988a",
+    title: "Portfolio insights",
+    description: "Make data-driven investment decisions",
   },
 ];
 
 export function Features() {
   return (
-    <section id="features" className="py-20 bg-gray-50">
+    <section id="product" className="py-24 bg-black">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-4xl font-bold mb-4"
-          >
-            Powerful Features
-          </motion.h2>
-          <p className="text-xl text-gray-600">
-            Everything you need to succeed in the digital world
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="max-w-2xl mx-auto text-center mb-16"
+        >
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+            Product
+          </h2>
+          <p className="text-lg text-white/80">
+            AI-powered analysis for investment professionals
           </p>
-        </div>
+        </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {features.map((feature, index) => (
             <motion.div
               key={feature.title}
@@ -74,26 +46,15 @@ export function Features() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
+              className="flex items-start gap-4 p-6 rounded-lg bg-white/5"
             >
-              <Card className="group hover:shadow-lg transition-shadow">
-                <CardHeader>
-                  <div className="mb-4">
-                    <feature.icon className="h-8 w-8 text-primary" />
-                  </div>
-                  <CardTitle>{feature.title}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-gray-600 mb-4">{feature.description}</p>
-                  <div className="relative rounded-lg overflow-hidden">
-                    <img
-                      src={feature.image}
-                      alt={feature.title}
-                      className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
-                  </div>
-                </CardContent>
-              </Card>
+              <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0" />
+              <div>
+                <h3 className="text-xl font-semibold text-white mb-2">
+                  {feature.title}
+                </h3>
+                <p className="text-white/70">{feature.description}</p>
+              </div>
             </motion.div>
           ))}
         </div>

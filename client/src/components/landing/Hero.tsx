@@ -4,57 +4,30 @@ import { ArrowRight } from "lucide-react";
 
 export function Hero() {
   return (
-    <section className="pt-32 pb-16 overflow-hidden">
+    <section className="min-h-screen pt-16 bg-black flex items-center">
       <div className="container mx-auto px-4">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5 }}
-          >
-            <h1 className="text-5xl md:text-6xl font-bold leading-tight mb-6">
-              Transform Your
-              <span className="bg-gradient-to-r from-primary to-blue-600 bg-clip-text text-transparent">
-                {" "}
-                Digital Experience
-              </span>
-            </h1>
-            <p className="text-xl text-gray-600 mb-8">
-              Discover a new way to manage and visualize your data with our
-              intuitive platform.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="group">
-                Get Started
-                <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-              </Button>
-              <Button size="lg" variant="outline">
-                Learn More
-              </Button>
-            </div>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="relative"
-          >
-            <div className="relative">
-              <img
-                src="https://images.unsplash.com/photo-1534948216015-843149f72be3"
-                alt="Product Dashboard"
-                className="rounded-lg shadow-2xl"
-              />
-              <div className="absolute inset-0 bg-gradient-to-tr from-primary/10 to-transparent rounded-lg" />
-            </div>
-            <img
-              src="https://images.unsplash.com/photo-1627389955805-5bf2447e9a75"
-              alt="Abstract Shape"
-              className="absolute -z-10 -top-10 -right-10 w-48 opacity-50 blur-sm"
-            />
-          </motion.div>
-        </div>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="max-w-3xl mx-auto text-center"
+        >
+          <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold leading-tight mb-6">
+            <span className="text-white">The</span>{" "}
+            <span className="bg-gradient-to-r from-primary to-primary/80 bg-clip-text text-transparent">
+              future of asset management
+            </span>
+          </h1>
+          <p className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl mx-auto">
+            We provide AI-powered data analysis to enhance your investment capabilities
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button size="lg" className="group">
+              Book a demo
+              <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+            </Button>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
