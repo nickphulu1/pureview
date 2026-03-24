@@ -67,7 +67,7 @@ function CtaButton({ className = "" }: { className?: string }) {
 export function Features() {
   return (
     <>
-      <section id="om-oss" className="py-16 md:py-24 bg-white">
+      <section id="om-oss" className="py-16 md:py-24 bg-[#FBFCFE]">
         <div className="container mx-auto px-4">
           <div className="flex flex-col lg:flex-row gap-12 items-center">
             <motion.div
@@ -89,15 +89,15 @@ export function Features() {
               viewport={{ once: true }}
               className="flex-1 order-1 lg:order-2"
             >
-              <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-6">
+              <h2 className="text-3xl md:text-4xl font-extrabold text-brand-dark mb-6">
                 Äntligen...Ett Snabbt & Smidigt Sätt Att Få{" "}
                 <span className="text-primary">Fläckfria Fönster!</span>
               </h2>
-              <p className="text-gray-600 text-lg mb-6 leading-relaxed">
+              <p className="text-brand-dark/65 text-lg mb-6 leading-relaxed">
                 Är du trött på smutsiga fönster? Trött på att putsa dina fönster för att senare hitta ränder och fläckar? På PureView hjälper vi hushåll att få fläckfria fönster{" "}
-                <strong className="text-gray-800">utan stegar eller risker för olyckor på mindre än 2 timmar – garanterat!</strong>
+                <strong className="text-brand-dark">utan stegar eller risker för olyckor på mindre än 2 timmar – garanterat!</strong>
               </p>
-              <p className="text-gray-600 mb-8 leading-relaxed">
+              <p className="text-brand-dark/65 mb-8 leading-relaxed">
                 Under de senaste åren har vi hjälpt hundratals husägare att enkelt få fläckfria fönster utan de dagar av hårt arbete och försök som krävs när man gör det själv.
               </p>
 
@@ -106,8 +106,8 @@ export function Features() {
                   <div key={b.title} className="flex items-start gap-3 p-4 rounded-xl bg-primary/5 border border-primary/15">
                     <b.icon className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
                     <div>
-                      <p className="font-semibold text-gray-900 text-sm">{b.title}</p>
-                      <p className="text-gray-500 text-sm mt-0.5">{b.desc}</p>
+                      <p className="font-semibold text-brand-dark text-sm">{b.title}</p>
+                      <p className="text-brand-dark/55 text-sm mt-0.5">{b.desc}</p>
                     </div>
                   </div>
                 ))}
@@ -127,11 +127,11 @@ export function Features() {
             viewport={{ once: true }}
             className="max-w-3xl mx-auto text-center mb-12"
           >
-            <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">
+            <h2 className="text-3xl md:text-4xl font-extrabold text-brand-dark mb-4">
               Följ Helt Enkelt Våra Råd Till Ett{" "}
               <span className="text-primary">Fläckfritt Avslut</span>
             </h2>
-            <p className="text-gray-600 text-lg">
+            <p className="text-brand-dark/65 text-lg">
               Att få fläckfria fönster kan vara mycket lättare än du tror. Vi har gjort allt det hårda arbetet åt dig – du behöver bara boka!
             </p>
           </motion.div>
@@ -147,7 +147,7 @@ export function Features() {
                 className="text-center bg-white rounded-2xl p-8 shadow-sm border border-primary/15"
               >
                 <div className="text-4xl md:text-5xl font-extrabold text-primary mb-2">{s.value}</div>
-                <div className="text-gray-600 font-medium">{s.label}</div>
+                <div className="text-brand-dark/65 font-medium">{s.label}</div>
               </motion.div>
             ))}
           </div>
@@ -158,7 +158,7 @@ export function Features() {
         </div>
       </section>
 
-      <section className="py-16 md:py-24 bg-gray-950 text-white">
+      <section className="py-16 md:py-24 bg-brand-dark text-white">
         <div className="container mx-auto px-4">
           <div className="flex flex-col lg:flex-row gap-12 items-center">
             <motion.div
@@ -170,22 +170,18 @@ export function Features() {
               <div className="inline-block bg-red-500 text-white text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-6">
                 Viktig statistik
               </div>
-              <h2 className="text-3xl md:text-4xl font-extrabold mb-6 leading-tight">
+              <h2 className="text-3xl md:text-4xl font-extrabold mb-6 leading-tight text-white">
                 74% Av Hushåll{" "}
                 <span className="text-primary">Kommer Aldrig Att Få Fläckfria Fönster</span>{" "}
                 Utan Rätt Hjälp
               </h2>
-              <p className="text-gray-300 text-lg mb-6 leading-relaxed">
+              <p className="text-white/70 text-lg mb-6 leading-relaxed">
                 Tyvärr kommer 74% av alla som putsar själva aldrig att uppnå deras fläckfria dröm. Det är inte deras fel – de har helt enkelt inte lärt sig de rätta teknikerna.
               </p>
-              <p className="text-gray-300 mb-8 leading-relaxed">
+              <p className="text-white/70 mb-8 leading-relaxed">
                 Vi kan visa dig exakt vad vi gjorde för att uppnå över 12 000 fläckfria fönster och hur du kan uppnå ett fläckfritt avslut med samma strategier.
               </p>
-              <Button size="lg" asChild className="text-base px-8 py-6 shadow-lg">
-                <a href="https://pureview.se/bokning" target="_blank" rel="noopener noreferrer">
-                  HÄMTA DIN KOSTNADSFRIA OFFERT
-                </a>
-              </Button>
+              <CtaButton />
             </motion.div>
 
             <motion.div
@@ -204,7 +200,7 @@ export function Features() {
         </div>
       </section>
 
-      <section className="py-16 md:py-24 bg-white">
+      <section className="py-16 md:py-24 bg-[#FBFCFE]">
         <div className="container mx-auto px-4 max-w-4xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -212,7 +208,7 @@ export function Features() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">
+            <h2 className="text-3xl md:text-4xl font-extrabold text-brand-dark mb-4">
               Fördelarna med att säkra en{" "}
               <span className="text-primary">gratis offert</span> med PureView
             </h2>
@@ -231,8 +227,8 @@ export function Features() {
                 <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-0.5" />
                 <div>
                   <span className="inline-block text-xs font-bold text-red-500 uppercase tracking-widest mb-1">{item.label}</span>
-                  <h3 className="font-bold text-gray-900 mb-1">{item.title}</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">{item.desc}</p>
+                  <h3 className="font-bold text-brand-dark mb-1">{item.title}</h3>
+                  <p className="text-brand-dark/60 text-sm leading-relaxed">{item.desc}</p>
                 </div>
               </motion.div>
             ))}

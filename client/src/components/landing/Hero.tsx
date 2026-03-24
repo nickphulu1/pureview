@@ -13,7 +13,7 @@ const logos = [
 export function Hero() {
   return (
     <>
-      <section className="bg-gradient-to-b from-primary/8 to-white pt-12 pb-16 md:pt-20 md:pb-24">
+      <section className="bg-gradient-to-b from-primary/8 to-[#FBFCFE] pt-12 pb-16 md:pt-20 md:pb-24">
         <div className="container mx-auto px-4">
           <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
             <motion.div
@@ -29,14 +29,14 @@ export function Hero() {
                 <span className="ml-1 text-sm font-semibold text-amber-700">4.4 stjärnor på Trustpilot</span>
               </div>
 
-              <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold leading-tight text-gray-900 mb-6">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold leading-tight text-brand-dark mb-6">
                 Äntligen! Hur Man Får{" "}
                 <span className="text-primary">Kristallklara Fönster</span>{" "}
                 Snabbt, Smidigt, Utan Stegar Eller Risk För Olyckor{" "}
                 <span className="text-primary">På Mindre Än 2 Timmar, Garanterat!</span>
               </h1>
 
-              <p className="text-lg text-gray-600 mb-8 max-w-xl mx-auto lg:mx-0">
+              <p className="text-lg text-brand-dark/65 mb-8 max-w-xl mx-auto lg:mx-0">
                 För att få din kostnadsfria offert för fönsterputs, klicka på knappen nedan och få en gratis offert direkt online.
               </p>
 
@@ -65,8 +65,8 @@ export function Hero() {
                   </div>
                 </div>
                 <div>
-                  <span className="font-bold text-gray-900 text-lg">200+</span>
-                  <p className="text-sm text-gray-500">Nöjda Kunder</p>
+                  <span className="font-bold text-brand-dark text-lg">200+</span>
+                  <p className="text-sm text-brand-dark/55">Nöjda Kunder</p>
                 </div>
               </div>
             </motion.div>
@@ -92,7 +92,7 @@ export function Hero() {
 
       <section className="bg-white border-y border-primary/10 py-8">
         <div className="container mx-auto px-4">
-          <p className="text-center text-sm font-semibold text-gray-400 uppercase tracking-widest mb-6">
+          <p className="text-center text-sm font-semibold text-brand-dark/40 uppercase tracking-widest mb-6">
             As Seen In
           </p>
           <div className="overflow-hidden">

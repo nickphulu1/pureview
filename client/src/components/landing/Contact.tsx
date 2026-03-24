@@ -89,7 +89,7 @@ export function Contact() {
               ))}
               <span className="ml-1 text-sm font-semibold text-amber-700">Always 4.4 Star</span>
             </div>
-            <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">
+            <h2 className="text-3xl md:text-4xl font-extrabold text-brand-dark mb-4">
               Vad har våra kunder att{" "}
               <span className="text-primary">säga om oss?</span>
             </h2>
@@ -119,8 +119,8 @@ export function Contact() {
                   ))}
                 </div>
                 <div>
-                  <p className="font-bold text-gray-900 mb-1">{r.title}</p>
-                  <p className="text-gray-600 text-sm leading-relaxed">{r.text}</p>
+                  <p className="font-bold text-brand-dark mb-1">{r.title}</p>
+                  <p className="text-brand-dark/60 text-sm leading-relaxed">{r.text}</p>
                 </div>
                 <div className="flex items-center gap-3 mt-auto">
                   <img
@@ -128,7 +128,7 @@ export function Contact() {
                     alt={r.name}
                     className="w-10 h-10 rounded-full object-cover border border-primary/20"
                   />
-                  <span className="font-semibold text-gray-800 text-sm">{r.name}</span>
+                  <span className="font-semibold text-brand-dark text-sm">{r.name}</span>
                 </div>
               </motion.div>
             ))}
@@ -143,7 +143,7 @@ export function Contact() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-3xl md:text-5xl font-extrabold mb-6">
+            <h2 className="text-3xl md:text-5xl font-extrabold mb-6 text-white">
               Upplev skillnaden med PureView
             </h2>
             <p className="text-white/85 text-lg mb-8 max-w-xl mx-auto">
@@ -152,7 +152,7 @@ export function Contact() {
             <Button
               size="lg"
               asChild
-              className="bg-white text-primary hover:bg-primary/5 text-base px-10 py-6 font-bold shadow-lg border border-white/20"
+              className="bg-white text-primary hover:bg-white/90 text-base px-10 py-6 font-bold shadow-lg"
             >
               <a href="https://pureview.se/bokning" target="_blank" rel="noopener noreferrer">
                 HÄMTA DIN KOSTNADSFRIA OFFERT
@@ -162,7 +162,7 @@ export function Contact() {
         </div>
       </section>
 
-      <section id="faq" className="py-16 md:py-24 bg-white">
+      <section id="faq" className="py-16 md:py-24 bg-[#FBFCFE]">
         <div className="container mx-auto px-4 max-w-2xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -170,7 +170,7 @@ export function Contact() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">
+            <h2 className="text-3xl md:text-4xl font-extrabold text-brand-dark mb-4">
               Har du frågor?{" "}
               <span className="text-primary">Vi har svaren</span>
             </h2>
@@ -188,10 +188,10 @@ export function Contact() {
                   value={`item-${i}`}
                   className="border border-primary/15 rounded-xl px-6 shadow-sm bg-white hover:border-primary/30 transition-colors"
                 >
-                  <AccordionTrigger className="text-left font-semibold text-gray-900 hover:text-primary py-5">
+                  <AccordionTrigger className="text-left font-semibold text-brand-dark hover:text-primary py-5">
                     {item.q}
                   </AccordionTrigger>
-                  <AccordionContent className="text-gray-600 pb-5 leading-relaxed">
+                  <AccordionContent className="text-brand-dark/65 pb-5 leading-relaxed">
                     {item.a}
                   </AccordionContent>
                 </AccordionItem>
@@ -201,12 +201,10 @@ export function Contact() {
         </div>
       </section>
 
-      <footer className="bg-gray-950 text-gray-400 py-10">
+      <footer className="bg-brand-dark text-white/50 py-10">
         <div className="container mx-auto px-4 text-center">
           <div className="flex items-center justify-center gap-2 mb-4">
-            <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
-              <span className="text-white font-bold text-sm">P</span>
-            </div>
+            <img src="/logo.png" alt="PureView" className="h-8 w-auto object-contain brightness-200" />
             <span className="text-white font-bold text-xl">PureView</span>
           </div>
           <p className="text-sm mb-1">
