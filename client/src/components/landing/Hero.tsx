@@ -13,7 +13,7 @@ const logos = [
 export function Hero() {
   return (
     <>
-      <section className="bg-gradient-to-b from-green-50 to-white pt-12 pb-16 md:pt-20 md:pb-24">
+      <section className="bg-gradient-to-b from-primary/8 to-white pt-12 pb-16 md:pt-20 md:pb-24">
         <div className="container mx-auto px-4">
           <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
             <motion.div
@@ -78,7 +78,7 @@ export function Hero() {
               className="flex-1 w-full max-w-sm lg:max-w-md"
             >
               <div className="relative">
-                <div className="absolute -inset-4 bg-primary/10 rounded-3xl blur-xl" />
+                <div className="absolute -inset-4 bg-primary/15 rounded-3xl blur-xl" />
                 <img
                   src="https://framerusercontent.com/images/lSQpYCX3zamZtsDbm6cf2CHHww.jpg?width=828&height=1462"
                   alt="PureView fönsterputs"
@@ -90,7 +90,7 @@ export function Hero() {
         </div>
       </section>
 
-      <section className="bg-white border-y border-gray-100 py-8">
+      <section className="bg-white border-y border-primary/10 py-8">
         <div className="container mx-auto px-4">
           <p className="text-center text-sm font-semibold text-gray-400 uppercase tracking-widest mb-6">
             As Seen In

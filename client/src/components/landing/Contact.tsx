@@ -75,7 +75,7 @@ const faqItems = [
 export function Contact() {
   return (
     <>
-      <section id="recensioner" className="py-16 md:py-24 bg-gray-50">
+      <section id="recensioner" className="py-16 md:py-24 bg-primary/5">
         <div className="container mx-auto px-4">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -111,7 +111,7 @@ export function Contact() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08 }}
-                className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 flex flex-col gap-4"
+                className="bg-white rounded-2xl p-6 shadow-sm border border-primary/10 flex flex-col gap-4"
               >
                 <div className="flex items-center gap-1">
                   {[...Array(r.stars)].map((_, j) => (
@@ -126,7 +126,7 @@ export function Contact() {
                   <img
                     src={r.img}
                     alt={r.name}
-                    className="w-10 h-10 rounded-full object-cover border border-gray-100"
+                    className="w-10 h-10 rounded-full object-cover border border-primary/20"
                   />
                   <span className="font-semibold text-gray-800 text-sm">{r.name}</span>
                 </div>
@@ -146,13 +146,13 @@ export function Contact() {
             <h2 className="text-3xl md:text-5xl font-extrabold mb-6">
               Upplev skillnaden med PureView
             </h2>
-            <p className="text-white/80 text-lg mb-8 max-w-xl mx-auto">
+            <p className="text-white/85 text-lg mb-8 max-w-xl mx-auto">
               Boka din kostnadsfria offert idag och se varför hundratals nöjda kunder litar på oss.
             </p>
             <Button
               size="lg"
               asChild
-              className="bg-white text-primary hover:bg-gray-100 text-base px-10 py-6 font-bold shadow-lg"
+              className="bg-white text-primary hover:bg-primary/5 text-base px-10 py-6 font-bold shadow-lg border border-white/20"
             >
               <a href="https://pureview.se/bokning" target="_blank" rel="noopener noreferrer">
                 HÄMTA DIN KOSTNADSFRIA OFFERT
@@ -186,7 +186,7 @@ export function Contact() {
                 <AccordionItem
                   key={i}
                   value={`item-${i}`}
-                  className="border border-gray-100 rounded-xl px-6 shadow-sm bg-white"
+                  className="border border-primary/15 rounded-xl px-6 shadow-sm bg-white hover:border-primary/30 transition-colors"
                 >
                   <AccordionTrigger className="text-left font-semibold text-gray-900 hover:text-primary py-5">
                     {item.q}
@@ -201,22 +201,25 @@ export function Contact() {
         </div>
       </section>
 
-      <footer className="bg-gray-900 text-gray-400 py-8">
+      <footer className="bg-gray-950 text-gray-400 py-10">
         <div className="container mx-auto px-4 text-center">
           <div className="flex items-center justify-center gap-2 mb-4">
-            <div className="w-7 h-7 bg-primary rounded-full flex items-center justify-center">
-              <span className="text-white font-bold text-xs">P</span>
+            <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
+              <span className="text-white font-bold text-sm">P</span>
             </div>
-            <span className="text-white font-bold text-lg">PureView</span>
+            <span className="text-white font-bold text-xl">PureView</span>
           </div>
-          <p className="text-sm">
+          <p className="text-sm mb-1">
             &copy; {new Date().getFullYear()} PureView. Alla rättigheter förbehållna.
           </p>
-          <p className="text-sm mt-1">
-            <a href="https://pureview.se" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
-              pureview.se
-            </a>
-          </p>
+          <a
+            href="https://pureview.se"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-primary hover:text-primary/80 transition-colors"
+          >
+            pureview.se
+          </a>
         </div>
       </footer>
     </>

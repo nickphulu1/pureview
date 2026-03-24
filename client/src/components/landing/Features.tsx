@@ -95,7 +95,7 @@ export function Features() {
               </h2>
               <p className="text-gray-600 text-lg mb-6 leading-relaxed">
                 Är du trött på smutsiga fönster? Trött på att putsa dina fönster för att senare hitta ränder och fläckar? På PureView hjälper vi hushåll att få fläckfria fönster{" "}
-                <strong>utan stegar eller risker för olyckor på mindre än 2 timmar – garanterat!</strong>
+                <strong className="text-gray-800">utan stegar eller risker för olyckor på mindre än 2 timmar – garanterat!</strong>
               </p>
               <p className="text-gray-600 mb-8 leading-relaxed">
                 Under de senaste åren har vi hjälpt hundratals husägare att enkelt få fläckfria fönster utan de dagar av hårt arbete och försök som krävs när man gör det själv.
@@ -103,7 +103,7 @@ export function Features() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {benefits.map((b) => (
-                  <div key={b.title} className="flex items-start gap-3 p-4 rounded-xl bg-green-50 border border-green-100">
+                  <div key={b.title} className="flex items-start gap-3 p-4 rounded-xl bg-primary/5 border border-primary/15">
                     <b.icon className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
                     <div>
                       <p className="font-semibold text-gray-900 text-sm">{b.title}</p>
@@ -119,7 +119,7 @@ export function Features() {
         </div>
       </section>
 
-      <section id="tjanster" className="py-16 md:py-24 bg-green-50">
+      <section id="tjanster" className="py-16 md:py-24 bg-primary/8">
         <div className="container mx-auto px-4">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -144,7 +144,7 @@ export function Features() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1 }}
-                className="text-center bg-white rounded-2xl p-8 shadow-sm border border-green-100"
+                className="text-center bg-white rounded-2xl p-8 shadow-sm border border-primary/15"
               >
                 <div className="text-4xl md:text-5xl font-extrabold text-primary mb-2">{s.value}</div>
                 <div className="text-gray-600 font-medium">{s.label}</div>
@@ -158,7 +158,7 @@ export function Features() {
         </div>
       </section>
 
-      <section className="py-16 md:py-24 bg-gray-900 text-white">
+      <section className="py-16 md:py-24 bg-gray-950 text-white">
         <div className="container mx-auto px-4">
           <div className="flex flex-col lg:flex-row gap-12 items-center">
             <motion.div
@@ -172,7 +172,7 @@ export function Features() {
               </div>
               <h2 className="text-3xl md:text-4xl font-extrabold mb-6 leading-tight">
                 74% Av Hushåll{" "}
-                <span className="text-green-400">Kommer Aldrig Att Få Fläckfria Fönster</span>{" "}
+                <span className="text-primary">Kommer Aldrig Att Få Fläckfria Fönster</span>{" "}
                 Utan Rätt Hjälp
               </h2>
               <p className="text-gray-300 text-lg mb-6 leading-relaxed">
@@ -181,7 +181,7 @@ export function Features() {
               <p className="text-gray-300 mb-8 leading-relaxed">
                 Vi kan visa dig exakt vad vi gjorde för att uppnå över 12 000 fläckfria fönster och hur du kan uppnå ett fläckfritt avslut med samma strategier.
               </p>
-              <Button size="lg" asChild className="bg-green-500 hover:bg-green-600 text-white text-base px-8 py-6">
+              <Button size="lg" asChild className="text-base px-8 py-6 shadow-lg">
                 <a href="https://pureview.se/bokning" target="_blank" rel="noopener noreferrer">
                   HÄMTA DIN KOSTNADSFRIA OFFERT
                 </a>
@@ -226,7 +226,7 @@ export function Features() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08 }}
-                className="flex items-start gap-4 p-6 rounded-xl border border-gray-100 bg-white shadow-sm hover:shadow-md transition-shadow"
+                className="flex items-start gap-4 p-6 rounded-xl border border-primary/10 bg-white shadow-sm hover:shadow-md hover:border-primary/25 transition-all"
               >
                 <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-0.5" />
                 <div>
