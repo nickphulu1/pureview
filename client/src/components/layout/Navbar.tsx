@@ -1,19 +1,57 @@
 import { Button } from "@/components/ui/button";
+import { Menu, X } from "lucide-react";
+import { useState } from "react";
 
 export function Navbar() {
+  const [open, setOpen] = useState(false);
+
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-black/95">
-      <div className="container mx-auto">
-        <div className="flex items-center justify-center h-16">
-          <div className="flex items-center space-x-12">
-            <a href="#product" className="text-white/80 hover:text-primary transition-colors">
-              Product
-            </a>
-            <Button variant="ghost" className="text-primary hover:text-primary/80">
-              Book a demo
+    <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-100 shadow-sm">
+      <div className="container mx-auto px-4">
+        <div className="flex items-center justify-between h-16">
+          <a href="/" className="flex items-center gap-2">
+            <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
+              <span className="text-white font-bold text-sm">P</span>
+            </div>
+            <span className="text-xl font-bold text-gray-900">PureView</span>
+          </a>
+
+          <div className="hidden md:flex items-center gap-8">
+            <a href="#om-oss" className="text-gray-600 hover:text-primary transition-colors font-medium">Om oss</a>
+            <a href="#tjanster" className="text-gray-600 hover:text-primary transition-colors font-medium">Tjänster</a>
+            <a href="#recensioner" className="text-gray-600 hover:text-primary transition-colors font-medium">Recensioner</a>
+            <a href="#faq" className="text-gray-600 hover:text-primary transition-colors font-medium">FAQ</a>
+            <Button asChild>
+              <a href="https://pureview.se/bokning" target="_blank" rel="noopener noreferrer">
+                Gratis Offert
+              </a>
             </Button>
           </div>
+
+          <button
+            className="md:hidden p-2 rounded-md text-gray-600 hover:text-primary"
+            onClick={() => setOpen(!open)}
+            aria-label="Toggle menu"
+          >
+            {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          </button>
         </div>
+
+        {open && (
+          <div className="md:hidden pb-4 space-y-2 border-t border-gray-100 mt-2 pt-4">
+            <a href="#om-oss" onClick={() => setOpen(false)} className="block px-4 py-2 text-gray-600 hover:text-primary font-medium">Om oss</a>
+            <a href="#tjanster" onClick={() => setOpen(false)} className="block px-4 py-2 text-gray-600 hover:text-primary font-medium">Tjänster</a>
+            <a href="#recensioner" onClick={() => setOpen(false)} className="block px-4 py-2 text-gray-600 hover:text-primary font-medium">Recensioner</a>
+            <a href="#faq" onClick={() => setOpen(false)} className="block px-4 py-2 text-gray-600 hover:text-primary font-medium">FAQ</a>
+            <div className="px-4 pt-2">
+              <Button asChild className="w-full">
+                <a href="https://pureview.se/bokning" target="_blank" rel="noopener noreferrer">
+                  Gratis Offert
+                </a>
+              </Button>
+            </div>
+          </div>
+        )}
       </div>
     </nav>
   );
