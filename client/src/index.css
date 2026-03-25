@@ -10,10 +10,10 @@
   body {
     @apply font-sans antialiased text-foreground;
     background-color: #FBFCFE;
-    color: #053C33;
+    color: #0F172A;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    color: #053C33;
+    color: #0F172A;
   }
 }

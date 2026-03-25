@@ -12,7 +12,7 @@ export default {
       },
       colors: {
         brand: {
-          dark: "#053C33",
+          dark: "#0F172A",
           blue: "#3497CB",
         },
         background: "hsl(var(--background))",
